@@ -40,6 +40,7 @@ namespace lab_4
             devChat.Unsubscribe(user1);
             devChat.SendMessage("Маріє, ти встигаєш закрити таски?");
 
+            //Кінець виконання программ(Очікує натискання клавіші)
             Console.ReadLine();
         }
     }
