@@ -4,6 +4,8 @@ using System.Text;
 
 namespace lab_4
 {
+    //Патерн Adapter 
+
     // Загальний інтерфейс, який очікує клієнт
     public interface ITextReader
     {

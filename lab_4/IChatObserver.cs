@@ -4,6 +4,8 @@ using System.Text;
 
 namespace lab_4
 {
+    //Патерн Observer
+
     // Інтерфейс спостерігача (Користувача)
     public interface IChatObserver
     {
