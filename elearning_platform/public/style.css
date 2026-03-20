@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
+
+.form-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #2ecc71;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.course-card h3 {
+    margin-top: 0;
+}
+
+.duration {
+    font-weight: bold;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
+
+/* Додай ці стилі до існуючого файлу style.css */
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-cancel { background-color: #95a5a6; }
+.btn-cancel:hover { background-color: #7f8c8d; }
+
+.card-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-edit {
+    background-color: #f39c12;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+.btn-edit:hover { background-color: #d68910; }
+
+.btn-delete {
+    background-color: #e74c3c;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+.btn-delete:hover { background-color: #c0392b; }

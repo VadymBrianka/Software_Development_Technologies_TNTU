@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Платформа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Платформа електронного навчання</h1>
+        
+        <div class="form-container">
+            <h2 id="formTitle">Додати новий курс</h2>
+            <form id="courseForm">
+                <input type="hidden" id="courseId">
+                <input type="text" id="title" placeholder="Назва курсу" required>
+                <input type="text" id="description" placeholder="Опис курсу" required>
+                <input type="text" id="duration" placeholder="Тривалість (напр., 4 тижні)" required>
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">Додати курс</button>
+                    <button type="button" id="cancelBtn" class="btn-cancel" style="display: none;">Скасувати</button>
+                </div>
+            </form>
+        </div>
+
+        <h2>Доступні курси</h2>
+        <div id="coursesList" class="courses-grid">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

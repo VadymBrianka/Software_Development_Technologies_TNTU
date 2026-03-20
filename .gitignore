@@ -1,0 +1,4 @@
+.vs/
+elearning_platform/node_modules
+*.user
+*.suo
